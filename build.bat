@@ -1,0 +1,2 @@
+@echo off
+g++ -std=c++17 src/main.cpp src/app/Bank.cpp src/domain/account/Account.cpp src/domain/account/SavingsAccount.cpp src/domain/account/CheckingAccount.cpp src/domain/transaction/TransactionHistory.cpp -o BankApp
